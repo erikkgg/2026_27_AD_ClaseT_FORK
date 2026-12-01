@@ -81,6 +81,16 @@ public class ProductoDAOImplFicheros implements ProductoDAO {
         }
     }
 
+    @Override
+    public boolean borrar(int id) throws DAOException {
+        return false;
+    }
+
+    @Override
+    public Producto buscar(int id) throws DAOException {
+        return null;
+    }
+
     /**
      *
      * @param raf
